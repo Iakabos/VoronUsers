@@ -8,3 +8,9 @@ The "link_slotted" piece is intended to replace some of the original links towar
 
 In summary, for a stock build size you will need one "stock_bottom", 18 "links" (with up to 8 being the "slotted" variant), and one top anchor (this can be "anchor_closed", "anchor_open", or both of "top" and "adapter"
 To assemble this chain you will also need a small length of 6mm 2GT belt and some 1.75mm filament to capture the belt in the end links. The belt you use for this can be of any quality.
+
+## Model preview
+
+![Four separate V0 beltchain parts: the open and closed anchors, the slotted link, and a stock link](./cad-preview.webp)
+
+*Curated STL render of selected parts, not an assembled view or a print photograph. Original stock link by Tinpec.*
